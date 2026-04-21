@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Team | CogniX Developers</title>
+  <link rel="stylesheet" href="/src/style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+  <nav class="navbar sticky">
+    <div class="container nav-container">
+      <a href="/" class="logo">CogniX <span>Developers</span></a>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/services.html">Services</a></li>
+        <li><a href="/projects.html">Projects</a></li>
+        <li><a href="/team.html" class="active">Team</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+      </ul>
+      <a href="/contact.html" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.9rem;">Get Started</a>
+    </div>
+  </nav>
+
+  <section class="section-padding" style="margin-top: 80px;">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="text-gold">Meet the Team</h2>
+        <p>A group of dedicated specialists working together to deliver high-quality digital solutions.</p>
+      </div>
+
+      <div class="grid-4">
+        <!-- Member 1 -->
+        <div class="card reveal" style="text-align: center; padding: 40px 20px;">
+          <div
+            style="width: 150px; height: 150px; margin: 0 auto 20px; border-radius: 50%; border: 3px solid var(--gold-primary); padding: 5px;">
+            <img src="/images/team/mohan 1.jpg" alt="Mohan Raj B"
+              style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+          </div>
+          <h3>Mohan Raj B</h3>
+          <p class="text-gold" style="font-size: 0.9rem; font-weight: 600; margin-bottom: 10px;">Full Stack Developer</p>
+          <div style="margin-bottom: 20px; font-size: 0.8rem; color: var(--text-gray);">
+            HTML • CSS • JS • React <br>
+            Python • Flask • APIs <br>
+            MySQL • AWS <br>
+            Unity / Unreal
+          </div>
+          <button class="btn btn-outline" onclick="openModal('mohan')" style="padding: 5px 15px; font-size: 0.8rem;">View Details</button>
+        </div>
+
+        <!-- Member 2 -->
+        <div class="card reveal" style="text-align: center; padding: 40px 20px;">
+          <div
+            style="width: 150px; height: 150px; margin: 0 auto 20px; border-radius: 50%; border: 3px solid var(--gold-primary); padding: 5px;">
+            <img src="/images/team/jey.jpg" alt="Jeyanthan E"
+              style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+          </div>
+          <h3>Jeyanthan E</h3>
+          <p class="text-gold" style="font-size: 0.9rem; font-weight: 600; margin-bottom: 10px;">Frontend & UI/UX Developer</p>
+          <div style="margin-bottom: 20px; font-size: 0.8rem; color: var(--text-gray);">
+            HTML • CSS • JS • Python <br>
+            Figma • Git • AWS <br>
+            Social Media & Branding
+          </div>
+          <button class="btn btn-outline" onclick="openModal('jeyanthan')" style="padding: 5px 15px; font-size: 0.8rem;">View Details</button>
+        </div>
+
+        <!-- Member 3 -->
+        <div class="card reveal" style="text-align: center; padding: 40px 20px;">
+          <div
+            style="width: 150px; height: 150px; margin: 0 auto 20px; border-radius: 50%; border: 3px solid var(--gold-primary); padding: 5px;">
+            <img src="/images/team/sathya.jpeg" alt="Sathya Narayanan R"
+              style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+          </div>
+          <h3>Sathya Narayanan R</h3>
+          <p class="text-gold" style="font-size: 0.9rem; font-weight: 600; margin-bottom: 10px;">Backend Developer</p>
+          <div style="margin-bottom: 20px; font-size: 0.8rem; color: var(--text-gray);">
+            Python • Node.js • APIs <br>
+            MySQL • Integration <br>
+            Client Communication
+          </div>
+          <button class="btn btn-outline" onclick="openModal('sathya')" style="padding: 5px 15px; font-size: 0.8rem;">View Details</button>
+        </div>
+
+        <!-- Member 4 -->
+        <div class="card reveal" style="text-align: center; padding: 40px 20px;">
+          <div
+            style="width: 150px; height: 150px; margin: 0 auto 20px; border-radius: 50%; border: 3px solid var(--gold-primary); padding: 5px;">
+            <img src="/images/team/santhosh.jpg" alt="Santhosh Saravanan V"
+              style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+          </div>
+          <h3>Santhosh Saravanan V</h3>
+          <p class="text-gold" style="font-size: 0.9rem; font-weight: 600; margin-bottom: 10px;">Full Stack Developer</p>
+          <div style="margin-bottom: 20px; font-size: 0.8rem; color: var(--text-gray);">
+            Java • Python • SQL <br>
+            React • Node.js <br>
+            Cloud • Leadership
+          </div>
+          <button class="btn btn-outline" onclick="openModal('santhosh')" style="padding: 5px 15px; font-size: 0.8rem;">View Details</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="/" class="logo">CogniX <span>Developers</span></a>
+          <p style="color: var(--text-gray); margin-top: 20px;">A brand by Cognitive Developers. We design and develop
+            complete web solutions — from idea to launch.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about.html">About</a></li>
+            <li><a href="/services.html">Services</a></li>
+            <li><a href="/projects.html">Projects</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="/team.html">Our Team</a></li>
+            <li><a href="/services.html#student">Student Projects</a></li>
+            <li><a href="/contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/cognix_developers?igsh=Z2k2azVlYjRweWti" target="_blank">Instagram</a></li>
+            <li><a href="https://wa.me/919751656658" target="_blank">WhatsApp</a></li>
+            <li><a href="mailto:cognixdevelopers@gmail.com">Gmail</a></li>
+            <li><a href="https://www.linkedin.com/in/cognitive-developers-438a15404" target="_blank">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CogniX Developers. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Team Member Modals -->
+  <!-- Mohan Raj B Modal -->
+  <div id="modal-mohan" class="modal-overlay">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal('mohan')">&times;</button>
+      <div class="modal-header">
+        <img src="/images/team/mohan 1.jpg" alt="Mohan Raj B">
+        <h2>Mohan Raj B</h2>
+        <p class="text-gold">Full Stack Developer</p>
+      </div>
+      <div class="modal-body">
+        <h4>💻 Web Development</h4>
+        <div>
+          <span class="modal-skill-tag">HTML</span>
+          <span class="modal-skill-tag">CSS</span>
+          <span class="modal-skill-tag">JavaScript</span>
+          <span class="modal-skill-tag">React</span>
+        </div>
+        
+        <h4>⚙️ Backend & APIs</h4>
+        <ul>
+          <li>Python (Flask)</li>
+          <li>REST APIs</li>
+        </ul>
+        
+        <h4>🗄️ Database</h4>
+        <ul>
+          <li>MySQL</li>
+          <li>PostgreSQL</li>
+        </ul>
+        
+        <h4>☁️ Cloud & Hosting</h4>
+        <ul>
+          <li>AWS (EC2, S3, IAM)</li>
+        </ul>
+        
+        <h4>🎮 Game Development</h4>
+        <ul>
+          <li>Unity / Unreal Engine</li>
+          <li>Game Logic, Physics, AI Basics</li>
+        </ul>
+        
+        <h4>🛠️ Tools</h4>
+        <div>
+          <span class="modal-skill-tag">Git</span>
+          <span class="modal-skill-tag">GitHub</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Jeyanthan E Modal -->
+  <div id="modal-jeyanthan" class="modal-overlay">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal('jeyanthan')">&times;</button>
+      <div class="modal-header">
+        <img src="/images/team/jey.jpg" alt="Jeyanthan E">
+        <h2>Jeyanthan E</h2>
+        <p class="text-gold">Frontend & UI/UX Developer</p>
+      </div>
+      <div class="modal-body">
+        <h4>💻 Frontend Development</h4>
+        <div>
+          <span class="modal-skill-tag">HTML</span>
+          <span class="modal-skill-tag">CSS</span>
+          <span class="modal-skill-tag">JavaScript</span>
+        </div>
+        
+        <h4>🎨 UI/UX Design</h4>
+        <ul>
+          <li>User Interface Design</li>
+          <li>User Experience</li>
+          <li>Figma</li>
+        </ul>
+        
+        <h4>⚙️ Programming & DevOps</h4>
+        <ul>
+          <li>Python</li>
+          <li>Jenkins</li>
+          <li>Git</li>
+          <li>GitHub</li>
+        </ul>
+        
+        <h4>🗄️ Database & Cloud</h4>
+        <ul>
+          <li>AWS</li>
+          <li>Cloud Computing</li>
+        </ul>
+        
+        <h4>📱 Social Media</h4>
+        <ul>
+          <li>Content Strategy</li>
+          <li>Branding</li>
+          <li>Page Management</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sathya Narayanan R Modal -->
+  <div id="modal-sathya" class="modal-overlay">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal('sathya')">&times;</button>
+      <div class="modal-header">
+        <img src="/images/team/sathya.jpeg" alt="Sathya Narayanan R">
+        <h2>Sathya Narayanan R</h2>
+        <p class="text-gold">Backend Developer</p>
+      </div>
+      <div class="modal-body">
+        <h4>⚙️ Backend Development</h4>
+        <ul>
+          <li>Python</li>
+          <li>Node.js</li>
+        </ul>
+        
+        <h4>🔗 API & Integration</h4>
+        <ul>
+          <li>Backend Connectivity</li>
+          <li>REST APIs</li>
+        </ul>
+        
+        <h4>🗄️ Database</h4>
+        <ul>
+          <li>MySQL</li>
+        </ul>
+        
+        <h4>🤝 Communication</h4>
+        <ul>
+          <li>Client Relationship Management</li>
+          <li>Project Coordination</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Santhosh Saravanan V Modal -->
+  <div id="modal-santhosh" class="modal-overlay">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal('santhosh')">&times;</button>
+      <div class="modal-header">
+        <img src="/images/team/santhosh.jpg" alt="Santhosh Saravanan V">
+        <h2>Santhosh Saravanan V</h2>
+        <p class="text-gold">Full Stack Developer</p>
+      </div>
+      <div class="modal-body">
+        <h4>💻 Full Stack Development</h4>
+        <ul>
+          <li>JavaScript</li>
+          <li>React.js</li>
+          <li>Node.js</li>
+        </ul>
+        
+        <h4>⚙️ Programming</h4>
+        <ul>
+          <li>Java</li>
+          <li>Python</li>
+          <li>SQL</li>
+        </ul>
+        
+        <h4>☁️ Cloud & Systems</h4>
+        <ul>
+          <li>Cloud Computing</li>
+        </ul>
+        
+        <h4>🤝 Leadership & Communication</h4>
+        <ul>
+          <li>Team Leadership</li>
+          <li>Client Communication</li>
+          <li>Project Coordination</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function openModal(id) {
+      document.getElementById('modal-' + id).classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+    
+    function closeModal(id) {
+      document.getElementById('modal-' + id).classList.remove('active');
+      document.body.style.overflow = 'auto';
+    }
+    
+    // Close modal on outside click
+    window.onclick = function(event) {
+      if (event.target.classList.contains('modal-overlay')) {
+        event.target.classList.remove('active');
+        document.body.style.overflow = 'auto';
+      }
+    }
+  </script>
+
+  <script type="module" src="/src/main.js"></script>
+  <script>lucide.createIcons();</script>
+</body>
+
+</html>

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | CogniX Developers</title>
+  <link rel="stylesheet" href="/src/style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  
+  <nav class="navbar sticky">
+    <div class="container nav-container">
+      <a href="/" class="logo">CogniX <span>Developers</span></a>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/services.html">Services</a></li>
+        <li><a href="/projects.html" class="active">Projects</a></li>
+        <li><a href="/team.html">Team</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+      </ul>
+      <a href="/contact.html" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.9rem;">Get Started</a>
+    </div>
+  </nav>
+
+  <section class="section-padding" style="margin-top: 80px;">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="text-gold">Our Projects</h2>
+        <p>A collection of some of our best work. Each project is built with precision and passion by the CogniX team.</p>
+      </div>
+
+      <div class="grid-3">
+        <!-- Project 1: DocFlow AI -->
+        <div class="project-card reveal">
+          <img src="https://images.unsplash.com/photo-1633419461186-7d40a38105ec?auto=format&fit=crop&w=800&q=80" alt="DocFlow AI" class="project-img">
+          <div class="project-overlay">
+            <h3 style="color: var(--gold-primary);">DocFlow AI</h3>
+            <p style="font-size: 0.9rem; margin: 10px 0;">Smart AI system converting unstructured documents into insights and risk alerts.</p>
+            <div style="font-size: 0.8rem; margin-bottom: 20px; display: flex; gap: 10px; opacity: 0.8;">
+              <span>#AI</span> <span>#PDF-Analysis</span> <span>#Automation</span>
+            </div>
+            <div style="display: flex; gap: 15px;">
+              <a href="https://gilded-klepon-74df1e.netlify.app" target="_blank" class="btn btn-primary" style="padding: 5px 15px; font-size: 0.8rem;">Live Demo</a>
+              <button onclick="openModal('docflow')" class="btn btn-outline" style="padding: 5px 15px; font-size: 0.8rem; border-color: #fff; color: #fff;">Details</button>
+            </div>
+            <p style="margin-top: 15px; font-size: 0.7rem; font-style: italic;">"Upload document → instantly get what it means."</p>
+          </div>
+        </div>
+
+        <!-- Project 2: Smart Inventory IMS -->
+        <div class="project-card reveal">
+          <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80" alt="Smart Inventory IMS" class="project-img">
+          <div class="project-overlay">
+            <h3 style="color: var(--gold-primary);">Smart Inventory IMS</h3>
+            <p style="font-size: 0.9rem; margin: 10px 0;">Role-based inventory system with precise location tracking and approval workflows.</p>
+            <div style="font-size: 0.8rem; margin-bottom: 20px; display: flex; gap: 10px; opacity: 0.8;">
+              <span>#Inventory</span> <span>#Workflow</span> <span>#Role-Logic</span>
+            </div>
+            <div style="display: flex; gap: 15px;">
+              <a href="https://stalwart-puppy-042907.netlify.app" target="_blank" class="btn btn-primary" style="padding: 5px 15px; font-size: 0.8rem;">Live Demo</a>
+              <button onclick="openModal('inventory')" class="btn btn-outline" style="padding: 5px 15px; font-size: 0.8rem; border-color: #fff; color: #fff;">Details</button>
+            </div>
+            <p style="margin-top: 15px; font-size: 0.7rem; font-style: italic;">"Manage inventory with precise location tracking."</p>
+          </div>
+        </div>
+
+        <!-- Project 3: CogniX AI Interpreter -->
+        <div class="project-card reveal">
+          <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80" alt="CogniX AI Interpreter" class="project-img">
+          <div class="project-overlay">
+            <h3 style="color: var(--gold-primary);">CogniX AI Interpreter</h3>
+            <p style="font-size: 0.9rem; margin: 10px 0;">Converts messy client messages into structured project plans and pricing.</p>
+            <div style="font-size: 0.8rem; margin-bottom: 20px; display: flex; gap: 10px; opacity: 0.8;">
+              <span>#NLP</span> <span>#SaaS-Tool</span> <span>#Proposal-Gen</span>
+            </div>
+            <div style="display: flex; gap: 15px;">
+              <a href="https://cognix-ai-interpreter.netlify.app" target="_blank" class="btn btn-primary" style="padding: 5px 15px; font-size: 0.8rem;">Live Demo</a>
+              <button onclick="openModal('interpreter')" class="btn btn-outline" style="padding: 5px 15px; font-size: 0.8rem; border-color: #fff; color: #fff;">Details</button>
+            </div>
+            <p style="margin-top: 15px; font-size: 0.7rem; font-style: italic;">"Turn raw client input into execution strategy."</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="/" class="logo">CogniX <span>Developers</span></a>
+          <p style="color: var(--text-gray); margin-top: 20px;">A brand by Cognitive Developers. We design and develop complete web solutions — from idea to launch.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about.html">About</a></li>
+            <li><a href="/services.html">Services</a></li>
+            <li><a href="/projects.html">Projects</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="/team.html">Our Team</a></li>
+            <li><a href="/services.html#student">Student Projects</a></li>
+            <li><a href="/contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/cognix_developers?igsh=Z2k2azVlYjRweWti" target="_blank">Instagram</a></li>
+            <li><a href="https://wa.me/919751656658" target="_blank">WhatsApp</a></li>
+            <li><a href="mailto:cognixdevelopers@gmail.com">Gmail</a></li>
+            <li><a href="https://www.linkedin.com/in/cognitive-developers-438a15404" target="_blank">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CogniX Developers. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Modals -->
+  
+  <!-- DocFlow AI Modal -->
+  <div id="modal-docflow" class="modal-overlay">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal('docflow')">&times;</button>
+      <div class="modal-header">
+        <h2 class="text-gold">DocFlow AI</h2>
+        <p style="color: var(--text-gray);">Intelligent Document Insight System</p>
+      </div>
+      <div class="modal-body">
+        <h4>🚀 Core Idea</h4>
+        <p style="color: var(--text-gray); margin-bottom: 20px;">DocFlow AI is a smart system that converts unstructured documents (PDFs, images, notes) into clear insights, risk alerts, and actionable decisions.</p>
+        
+        <h4>🔥 Key Features</h4>
+        <ul>
+          <li><strong>Auto-Classification:</strong> Automatically identifies department and document type using machine learning.</li>
+          <li><strong>Smart Summarization:</strong> Generates concise summaries highlighting critical points.</li>
+          <li><strong>Risk Detection:</strong> Categorizes documents into Low, Medium, or High risk levels based on content.</li>
+          <li><strong>Actionable Insights:</strong> Suggests the next logical step to take for each document.</li>
+          <li><strong>Smart Routing:</strong> Orchestrates workflows for approval, rejection, or escalation.</li>
+        </ul>
+
+        <h4>🎯 Core Value</h4>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 15px;">
+          <span class="modal-skill-tag">Saves Time</span>
+          <span class="modal-skill-tag">Reduces Manual Work</span>
+          <span class="modal-skill-tag">Better Decision Making</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Inventory IMS Modal -->
+  <div id="modal-inventory" class="modal-overlay">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal('inventory')">&times;</button>
+      <div class="modal-header">
+        <h2 class="text-gold">Smart Inventory IMS</h2>
+        <p style="color: var(--text-gray);">Role-Based Warehouse Management</p>
+      </div>
+      <div class="modal-body">
+        <h4>🚀 Core Idea</h4>
+        <p style="color: var(--text-gray); margin-bottom: 20px;">A role-based inventory management system that tracks products across warehouse locations while ensuring controlled operations through approval workflows.</p>
+        
+        <h4>🔥 Key Features</h4>
+        <ul>
+          <li><strong>Precision Tracking:</strong> Map-based storage hierarchy from Warehouse → Rack → Bin.</li>
+          <li><strong>Approval Workflows:</strong> All critical actions require manager verification.</li>
+          <li><strong>RBAC (Role Based Access):</strong> Specific interfaces for Operators, Managers, and Sales teams.</li>
+          <li><strong>Advanced Analytics:</strong> Real-time tracking of stock movement and operator efficiency.</li>
+          <li><strong>Secure Operations:</strong> Every action is controlled, monitored, and logged.</li>
+        </ul>
+
+        <h4>🎯 Core Value</h4>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 15px;">
+          <span class="modal-skill-tag">Organized Storage</span>
+          <span class="modal-skill-tag">Controlled Actions</span>
+          <span class="modal-skill-tag">Activity Tracking</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AI Interpreter Modal -->
+  <div id="modal-interpreter" class="modal-overlay">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal('interpreter')">&times;</button>
+      <div class="modal-header">
+        <h2 class="text-gold">CogniX AI Interpreter</h2>
+        <p style="color: var(--text-gray);">Requirement to Execution Strategy</p>
+      </div>
+      <div class="modal-body">
+        <h4>🚀 Core Idea</h4>
+        <p style="color: var(--text-gray); margin-bottom: 20px;">A smart tool where users enter messy client messages, and the system converts them into structured project details, features, pricing, and timeline.</p>
+        
+        <h4>🔁 How It Works</h4>
+        <p style="color: var(--text-gray); margin-bottom: 10px;">User Input → AI Processing → Structured Output</p>
+        <ul>
+          <li><strong>Keyword Mapping:</strong> Detects technical requirements like 'payment', 'auth', 'database'.</li>
+          <li><strong>Complexity Scoring:</strong> Maps features to project type and timeline estimates.</li>
+          <li><strong>Dynamic Pricing:</strong> Generates editable price ranges based on detected scope.</li>
+          <li><strong>AI Recommendation:</strong> Suggests the best tech stack for the given requirements.</li>
+        </ul>
+
+        <h4>🔥 Key Features</h4>
+        <ul>
+          <li><strong>AI Animation:</strong> Feels like a real SaaS tool with high-quality processing visuals.</li>
+          <li><strong>Proposal Export:</strong> Instantly generate a PDF or text-based project proposal.</li>
+          <li><strong>Refine with AI:</strong> Option to iterate on the generated results.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function openModal(id) {
+      document.getElementById('modal-' + id).classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+    
+    function closeModal(id) {
+      document.getElementById('modal-' + id).classList.remove('active');
+      document.body.style.overflow = 'auto';
+    }
+    
+    // Close modal on outside click
+    window.onclick = function(event) {
+      if (event.target.classList.contains('modal-overlay')) {
+        event.target.classList.remove('active');
+        document.body.style.overflow = 'auto';
+      }
+    }
+  </script>
+
+  <script type="module" src="/src/main.js"></script>
+  <script>lucide.createIcons();</script>
+</body>
+</html>
