@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <script>
+    (function(){
+      var t = localStorage.getItem('cognix-theme');
+      if (t !== 'light' && t !== 'dark') {
+        t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Get Started | CogniX Developers</title>
+  <meta name="description" content="Start your project with CogniX Developers. Share your requirements, timeline, and budget in INR." />
+  <link rel="stylesheet" href="/src/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.453.0/dist/umd/lucide.min.js"></script>
+</head>
+<body>
+  <nav id="global-navbar" class="navbar"></nav>
+
+  <main>
+    <section class="page-top-section">
+      <div class="container" style="max-width: 920px;">
+        <div class="section-header reveal">
+          <span class="section-eyebrow"><i data-lucide="sparkles" style="width:14px;height:14px;"></i> Project Enquiry</span>
+          <h1 class="page-heading text-gold">Start Your Project</h1>
+          <p>Tell us about your vision and we will craft a tailored roadmap from idea to launch.</p>
+        </div>
+
+        <div style="text-align:center;">
+          <div class="island-progress" role="tablist" aria-label="Enquiry Steps">
+            <button type="button" class="island-step-pill active" role="tab">1. About You</button>
+            <button type="button" class="island-step-pill" role="tab">2. Scope</button>
+            <button type="button" class="island-step-pill" role="tab">3. Budget &amp; Timeline</button>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <form id="get-started-form">
+            <input type="hidden" name="access_key" value="26f80116-02b4-47b4-b36d-d907ba7ae059" />
+            <input type="hidden" name="subject" value="New Project Enquiry (Get Started) - CogniX" />
+            <input type="hidden" name="from_name" value="CogniX Get Started Portal" />
+            <input type="checkbox" name="botcheck" style="display: none;" />
+
+            <!-- Step 1: Personal & Company Information -->
+            <div class="wizard-step active">
+              <h2 style="font-size:1.35rem; margin-bottom:18px;">Personal &amp; Company Information</h2>
+              <div class="grid-2">
+                <div class="form-group">
+                  <label for="gs-name">Full Name *</label>
+                  <input type="text" id="gs-name" name="name" placeholder="Your Full Name" required class="form-control" />
+                </div>
+                <div class="form-group">
+                  <label for="gs-email">Email Address *</label>
+                  <input type="email" id="gs-email" name="email" placeholder="you@company.com" required class="form-control" />
+                </div>
+              </div>
+              <div class="grid-2">
+                <div class="form-group">
+                  <label for="gs-phone">Phone / WhatsApp</label>
+                  <input type="tel" id="gs-phone" name="phone" placeholder="+91 98765 43210" class="form-control" />
+                </div>
+                <div class="form-group">
+                  <label for="gs-company">Company / Organization</label>
+                  <input type="text" id="gs-company" name="company" placeholder="Company or Startup Name" class="form-control" />
+                </div>
+              </div>
+              <div style="display:flex; justify-content:flex-end; margin-top:10px;">
+                <button type="button" class="btn btn-primary" data-wizard-next>Next Step <i data-lucide="arrow-right"></i></button>
+              </div>
+            </div>
+
+            <!-- Step 2: Required Service & Project Requirements -->
+            <div class="wizard-step">
+              <h2 style="font-size:1.35rem; margin-bottom:18px;">Service &amp; Project Requirements</h2>
+              <div class="form-group">
+                <label for="gs-service">Required Service *</label>
+                <select id="gs-service" name="service" required class="form-control">
+                  <option value="">Select a service...</option>
+                  <option value="Web Development">Web Development</option>
+                  <option value="Web Application Development">Web Application Development</option>
+                  <option value="Mobile App Development">Mobile App Development</option>
+                  <option value="E-commerce Solutions">E-commerce Solutions</option>
+                  <option value="UI/UX Design">UI/UX Design</option>
+                  <option value="Digital Marketing">Digital Marketing</option>
+                  <option value="Web Hosting">Web Hosting</option>
+                  <option value="Website Maintenance">Website Maintenance</option>
+                  <option value="Final Year / IET Student Project">Final Year / IET Student Project</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="gs-requirements">Project Requirements *</label>
+                <textarea id="gs-requirements" name="message" rows="4" placeholder="Describe your project goals, features, and target audience..." required class="form-control"></textarea>
+              </div>
+              <div style="display:flex; justify-content:space-between; gap:12px; margin-top:10px;">
+                <button type="button" class="btn btn-outline" data-wizard-prev><i data-lucide="arrow-left"></i> Previous</button>
+                <button type="button" class="btn btn-primary" data-wizard-next>Next Step <i data-lucide="arrow-right"></i></button>
+              </div>
+            </div>
+
+            <!-- Step 3: Estimated Budget (INR) & Timeline -->
+            <div class="wizard-step">
+              <h2 style="font-size:1.35rem; margin-bottom:18px;">Budget (INR) &amp; Expected Timeline</h2>
+              <div class="grid-2">
+                <div class="form-group">
+                  <label for="gs-budget">Estimated Budget (INR)</label>
+                  <select id="gs-budget" name="budget_inr" class="form-control">
+                    <option value="">Select budget range...</option>
+                    <option value="₹10,000 – ₹25,000">₹10,000 – ₹25,000</option>
+                    <option value="₹25,000 – ₹50,000">₹25,000 – ₹50,000</option>
+                    <option value="₹50,000 – ₹1,00,000">₹50,000 – ₹1,00,000</option>
+                    <option value="₹1,00,000+">₹1,00,000+</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="gs-timeline">Expected Timeline</label>
+                  <select id="gs-timeline" name="timeline" class="form-control">
+                    <option value="">Select timeline...</option>
+                    <option value="1 – 2 Weeks">1 – 2 Weeks</option>
+                    <option value="2 – 4 Weeks">2 – 4 Weeks</option>
+                    <option value="1 – 2 Months">1 – 2 Months</option>
+                    <option value="Flexible">Flexible</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="gs-notes">Additional Information</label>
+                <textarea id="gs-notes" name="additional_notes" rows="3" placeholder="Any reference links, design preferences, or special requests..." class="form-control"></textarea>
+              </div>
+              <div style="display:flex; justify-content:space-between; gap:12px; margin-top:10px;">
+                <button type="button" class="btn btn-outline" data-wizard-prev><i data-lucide="arrow-left"></i> Previous</button>
+                <button type="submit" class="btn btn-primary">Submit Enquiry <i data-lucide="send"></i></button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="global-footer"></footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

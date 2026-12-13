@@ -11,6 +11,7 @@ export default defineConfig({
         projects: resolve(__dirname, 'projects.html'),
         services: resolve(__dirname, 'services.html'),
         team: resolve(__dirname, 'team.html'),
+        getStarted: resolve(__dirname, 'get-started.html'),
       },
     },
   },

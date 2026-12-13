@@ -2,103 +2,75 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <script>
+    (function(){
+      var t = localStorage.getItem('cognix-theme');
+      if (t !== 'light' && t !== 'dark') {
+        t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="icon" type="image/png" href="/favicon.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About Us | CogniX Developers</title>
+  <meta name="description" content="Learn more about CogniX Developers - a brand of CogniX Developers building modern, high-performance web products." />
   <link rel="stylesheet" href="/src/style.css" />
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.453.0/dist/umd/lucide.min.js"></script>
 </head>
 <body>
-  
-  <nav class="navbar sticky">
-    <div class="container nav-container">
-      <a href="/" class="logo">CogniX <span>Developers</span></a>
-      <ul class="nav-links">
-        <li><a href="/">Home</a></li>
-        <li><a href="/about.html" class="active">About</a></li>
-        <li><a href="/services.html">Services</a></li>
-        <li><a href="/projects.html">Projects</a></li>
-        <li><a href="/team.html">Team</a></li>
-        <li><a href="/contact.html">Contact</a></li>
-      </ul>
-      <a href="/contact.html" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.9rem;">Get Started</a>
-    </div>
-  </nav>
+  <nav id="global-navbar" class="navbar"></nav>
 
-  <section class="section-padding" style="margin-top: 80px;">
-    <div class="container">
-      <div class="grid-2" style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center;">
-        <div class="reveal">
-          <h2 class="text-gold" style="font-size: 3rem; margin-bottom: 30px;">Who We Are</h2>
-          <p style="font-size: 1.1rem; margin-bottom: 20px;">
-            CogniX Developers is a team under Cognitive Developers focused on building modern, high-performance websites and applications.
-          </p>
-          <p style="font-size: 1.1rem; margin-bottom: 20px;">
-            We combine design, development, and strategy to deliver complete digital solutions. Our mission is to bridge the gap between complex technology and intuitive user experiences.
-          </p>
-          <div style="margin-top: 30px; display: flex; gap: 20px;">
-            <div class="card" style="padding: 20px;">
-              <h4 class="text-gold">4+</h4>
-              <p>Elite Members</p>
+  <main>
+    <section class="page-top-section">
+      <div class="container">
+        <div class="grid-2" style="align-items: center;">
+          <div class="card reveal">
+            <span class="section-eyebrow"><i data-lucide="sparkles" style="width:14px;height:14px;"></i> About CogniX</span>
+            <h1 class="page-heading text-gold" style="margin-bottom: 18px;">Who We Are</h1>
+            <p style="font-size: 1.08rem; margin-bottom: 16px;">
+              CogniX Developers is an elite software development team under CogniX Developers, focused on building modern, high-performance websites and applications.
+            </p>
+            <p class="text-muted" style="margin-bottom: 26px;">
+              We combine design, development, and strategy to deliver complete digital solutions. Our mission is to bridge the gap between complex technology and intuitive user experiences. We write clean, efficient, and scalable code to elevate your business.
+            </p>
+
+            <div class="counters-grid">
+              <div class="card counter-card">
+                <div class="counter-number text-gold" data-target="10" data-format="plus">0</div>
+                <p class="text-muted">Elite Members</p>
+              </div>
+              <div class="card counter-card">
+                <div class="counter-number text-gold" data-target="100" data-format="percent">0</div>
+                <p class="text-muted">Commitment</p>
+              </div>
             </div>
-            <div class="card" style="padding: 20px;">
-              <h4 class="text-gold">100%</h4>
-              <p>Commitment</p>
+          </div>
+
+          <div class="card reveal" style="display:flex; flex-direction:column; align-items:center; justify-content:center;">
+            <div class="about-3d-stage" aria-hidden="true">
+              <div class="about-cubes-cluster">
+                <div class="glass-cube-3d glass-cube-side"></div>
+                <div class="glass-cube-3d glass-cube-main">
+                  <img src="/images/cognix-logo-dark.png" alt="" class="logo-for-dark" style="width:76px;" />
+                  <img src="/images/cognix-logo-light.png" alt="" class="logo-for-light" style="width:76px;" />
+                </div>
+                <div class="glass-cube-3d glass-cube-gold"></div>
+              </div>
+              <div class="floating-platform"></div>
+            </div>
+
+            <div style="width:100%; border-radius:20px; overflow:hidden; border:1px solid var(--glass-border); margin-top:12px;">
+              <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="CogniX Developers Team Collaboration" loading="lazy" style="width:100%; height:220px; object-fit:cover;" />
             </div>
           </div>
         </div>
-        <div class="reveal" style="position: relative;">
-          <div class="card" style="padding: 0; overflow: hidden; border-radius: 20px; border: 2px solid var(--gold-primary);">
-            <div style="height: 400px; background: url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80') center center; background-size: cover;"></div>
-          </div>
-          <div class="bg-glow" style="top: 50%; left: 50%; transform: translate(-50%, -50%); width: 120%; height: 120%;"></div>
-        </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- Footer (Same as index) -->
-  <footer>
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-about">
-          <a href="/" class="logo">CogniX <span>Developers</span></a>
-          <p style="color: var(--text-gray); margin-top: 20px;">A brand by Cognitive Developers. We design and develop complete web solutions — from idea to launch.</p>
-        </div>
-        <div class="footer-links">
-          <h4>Navigation</h4>
-          <ul>
-            <li><a href="/">Home</a></li>
-            <li><a href="/about.html">About</a></li>
-            <li><a href="/services.html">Services</a></li>
-            <li><a href="/projects.html">Projects</a></li>
-          </ul>
-        </div>
-        <div class="footer-links">
-          <h4>Quick Links</h4>
-          <ul>
-            <li><a href="/team.html">Our Team</a></li>
-            <li><a href="/services.html#student">Student Projects</a></li>
-            <li><a href="/contact.html">Contact Us</a></li>
-          </ul>
-        </div>
-        <div class="footer-links">
-          <h4>Connect</h4>
-          <ul>
-            <li><a href="https://www.instagram.com/cognix_developers?igsh=Z2k2azVlYjRweWti" target="_blank">Instagram</a></li>
-            <li><a href="https://wa.me/919751656658" target="_blank">WhatsApp</a></li>
-            <li><a href="mailto:cognixdevelopers@gmail.com">Gmail</a></li>
-            <li><a href="https://www.linkedin.com/in/cognitive-developers-438a15404" target="_blank">LinkedIn</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; 2026 CogniX Developers. All rights reserved.</p>
-      </div>
-    </div>
-  </footer>
+  <footer id="global-footer"></footer>
 
   <script type="module" src="/src/main.js"></script>
-  <script>lucide.createIcons();</script>
 </body>
 </html>
