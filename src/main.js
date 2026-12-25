@@ -4,7 +4,7 @@ import { initLiquidGlassNavbar } from './components/LiquidGlassNavbar.js';
 import { initDynamicIslandFooter } from './components/DynamicIslandFooter.js';
 import { initHero3DProcessor } from './components/Hero3DProcessor.js';
 import { initMobileAppsShowcase } from './components/MobileAppsShowcase.js';
-import { initGoogleAnalytics } from './components/Analytics.js';
+import { initGoogleAnalytics, trackEvent } from './components/Analytics.js';
 
 document.addEventListener('DOMContentLoaded', () => {
   initGoogleAnalytics();
@@ -253,6 +253,15 @@ function initWeb3Form(formId) {
       });
       const res = await response.json();
       if (response.status === 200) {
+        if (formId === 'get-started-form') {
+          trackEvent('get_started_submit', {
+            service: payload.service || 'unspecified',
+            budget_inr: payload.budget_inr || 'unspecified',
+            timeline: payload.timeline || 'unspecified',
+          });
+        } else if (formId === 'contact-form') {
+          trackEvent('contact_form_submit', { form_id: formId });
+        }
         statusBox.className = 'form-status success';
         statusBox.style.display = 'block';
         statusBox.innerHTML = '<strong>Success!</strong> Your enquiry has been sent. We will respond shortly.';
