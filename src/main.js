@@ -4,8 +4,10 @@ import { initLiquidGlassNavbar } from './components/LiquidGlassNavbar.js';
 import { initDynamicIslandFooter } from './components/DynamicIslandFooter.js';
 import { initHero3DProcessor } from './components/Hero3DProcessor.js';
 import { initMobileAppsShowcase } from './components/MobileAppsShowcase.js';
+import { initGoogleAnalytics } from './components/Analytics.js';
 
 document.addEventListener('DOMContentLoaded', () => {
+  initGoogleAnalytics();
   initThemeProvider();
   initCircuitBackground();
   initLiquidGlassNavbar();
